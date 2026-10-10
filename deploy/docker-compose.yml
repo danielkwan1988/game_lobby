@@ -1,0 +1,73 @@
+services:
+  app:
+    image: upside-down-lobby:${LOBBY_VERSION:-0.1.0}
+    build: ..
+    ports:
+      - "${LOBBY_PORT:-8080}:8080"
+    environment:
+      SERVER_PUBLIC_URL: ${LOBBY_PUBLIC_URL:-http://localhost:8080}
+      DATABASE_DRIVER: mysql
+      DATABASE_DSN: ${MYSQL_USER:-lobby}:${MYSQL_PASSWORD:-lobby}@tcp(mysql:3306)/${MYSQL_DATABASE:-game_lobby}?charset=utf8mb4&parseTime=true&loc=Local
+      REDIS_ADDR: redis:6379
+      SECURITY_JWT_SECRET: ${LOBBY_JWT_SECRET:?set LOBBY_JWT_SECRET in .env}
+      SECURITY_SUPER_ADMIN_EMAIL: ${LOBBY_ADMIN_EMAIL:-admin@lobby.local}
+      SECURITY_SUPER_ADMIN_PASSWORD: ${LOBBY_ADMIN_PASSWORD:?set LOBBY_ADMIN_PASSWORD in .env}
+      ROOM_IDLE_TIMEOUT_HOURS: ${LOBBY_IDLE_HOURS:-24}
+    volumes:
+      - app-data:/app/data
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  mysql:
+    image: mysql:8.0
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-rootpass}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-game_lobby}
+      MYSQL_USER: ${MYSQL_USER:-lobby}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-lobby}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-p${MYSQL_ROOT_PASSWORD:-rootpass}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      # 花生壳升级 https 后挂载证书：
+      # - ./nginx/certs:/etc/nginx/certs:ro
+    depends_on:
+      - app
+    restart: unless-stopped
+
+volumes:
+  app-data:
+  mysql-data:
+  redis-data:

@@ -1,0 +1,68 @@
+server:
+  host: "0.0.0.0"
+  port: 8080
+  # 本地留空即用 127.0.0.1；生产改成 https://你的域名（花生壳升级后填这里）
+  public_url: "http://127.0.0.1:8080"
+  read_timeout: 30s
+  write_timeout: 30s
+  trusted_proxies: []
+
+database:
+  driver: mysql
+  dsn: "lobby:lobby@tcp(127.0.0.1:3306)/game_lobby?charset=utf8mb4&parseTime=true&loc=Local"
+  max_open_conns: 20
+  max_idle_conns: 5
+  auto_migrate: true
+
+redis:
+  addr: "127.0.0.1:6379"
+  password: ""
+  db: 0
+  pool_size: 10
+  disabled: false
+
+storage:
+  provider: local
+  local_path: "./data/storage"
+  public_base: "/files"
+  bucket: "lobby"
+  use_ssl: false
+
+wechat:
+  enabled: false
+  app_id: ""
+  app_secret: ""
+  # 留空则自动取 server.public_url + /api/auth/wechat/callback
+  redirect_uri: ""
+  scope: "snsapi_userinfo"
+
+room:
+  idle_timeout_hours: 24
+  max_rooms_per_user: 10
+  max_players_per_room: 8
+  cleanup_every_seconds: 60
+  reclaim_grace_seconds: 180
+
+game:
+  package_max_size_mb: 200
+  icon_max_size_kb: 512
+  allowed_entry:
+    - index.html
+
+security:
+  jwt_secret: ""
+  jwt_expire_hours: 24
+  guest_expire_hours: 168
+  password_min_length: 8
+  captcha_expire_minutes: 10
+  captcha_length: 4
+  bcrypt_cost: 10
+  super_admin_email: ""
+  super_admin_password: ""
+  # 留空则自动取 server.public_url
+  allowed_origins: []
+
+log:
+  level: info
+  format: text
+  file: ""

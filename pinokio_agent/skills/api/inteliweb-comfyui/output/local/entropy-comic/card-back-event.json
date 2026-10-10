@@ -1,0 +1,7 @@
+{
+  "id": "card-back-event",
+  "prompt": "Symmetrical ornate collectible card back design, central police shield with radiant amber warning beacon, dark navy city silhouette, geometric comic book frame, no letters, American comic book illustration, graphic novel art, crisp bold black ink contours, intricate crosshatching, sophisticated cel shading, rich teal and amber color palette, cinematic composition, beautifully detailed, professional board game art, no text, no typography, no watermark",
+  "checkpoint": "dreamshaper_8.safetensors",
+  "seed": 2026100916,
+  "promptId": "b79ee6bf-067d-4114-9a08-5282599c2aea"
+}

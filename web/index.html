@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#101c22" />
+    <title>颠倒世界 · 游戏大厅</title>
+  </head>
+  <body>
+    <div id="app"><section id="boot-status" style="padding:32px;font-family:system-ui;color:#e6f0ec;background:#101c22"><h1>颠倒世界 · 游戏大厅</h1><p>正在加载 / Loading…</p><button onclick="location.reload()">重新加载 / Reload</button></section></div>
+    <script>setTimeout(function(){var box=document.getElementById('boot-status');if(box){box.querySelector('p').textContent='加载未完成，请检查网络后重新加载。 / Loading failed. Check your connection and reload.';}},10000);</script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

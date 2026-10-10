@@ -1,0 +1,11 @@
+{
+  "id": "status-cuffs",
+  "width": 512,
+  "height": 512,
+  "outputWidth": 128,
+  "outputHeight": 128,
+  "prompt": "A single pair of polished steel handcuffs linked by a short chain, clear readable metallic handcuff icon, centered isolated on dark navy background, American comic book illustration, graphic novel art, crisp bold black ink contours, intricate crosshatching, sophisticated cel shading, rich teal and amber color palette, cinematic composition, beautifully detailed, professional board game art, no text, no typography, no watermark",
+  "checkpoint": "dreamshaper_8.safetensors",
+  "seed": 2026100902,
+  "promptId": "ada759a8-a6e4-4db0-b556-62edfef76f2c"
+}

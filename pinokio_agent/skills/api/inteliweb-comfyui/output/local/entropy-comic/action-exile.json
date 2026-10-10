@@ -1,0 +1,7 @@
+{
+  "id": "action-exile",
+  "prompt": "Cyberpunk agent pushing a rival backward through a glowing doorway, dramatic forceful gesture, dynamic diagonal action composition, no blood, American comic book illustration, graphic novel art, crisp bold black ink contours, intricate crosshatching, sophisticated cel shading, rich teal and amber color palette, cinematic composition, beautifully detailed, professional board game art, no text, no typography, no watermark",
+  "checkpoint": "dreamshaper_8.safetensors",
+  "seed": 2026100907,
+  "promptId": "f74061b7-ea21-4586-b330-c3f4f0231ac6"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "status-wound",
+  "width": 512,
+  "height": 512,
+  "outputWidth": 128,
+  "outputHeight": 128,
+  "prompt": "A single stylized red medical cross with a bandaged shoulder armor emblem, injury status icon, bold simple readable silhouette, centered isolated on dark navy background, no blood, American comic book illustration, graphic novel art, crisp bold black ink contours, intricate crosshatching, sophisticated cel shading, rich teal and amber color palette, cinematic composition, beautifully detailed, professional board game art, no text, no typography, no watermark",
+  "checkpoint": "dreamshaper_8.safetensors",
+  "seed": 2026100901,
+  "promptId": "2a558aab-c1d0-44bb-8b35-4d6b414fd345"
+}

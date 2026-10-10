@@ -1,0 +1,23 @@
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+/data/
+/release/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

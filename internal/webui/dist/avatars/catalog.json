@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cat",
+    "name": "小猫",
+    "nameEn": "Cat",
+    "url": "/avatars/cat.png"
+  },
+  {
+    "id": "dog",
+    "name": "小狗",
+    "nameEn": "Dog",
+    "url": "/avatars/dog.png"
+  },
+  {
+    "id": "fox",
+    "name": "狐狸",
+    "nameEn": "Fox",
+    "url": "/avatars/fox.png"
+  },
+  {
+    "id": "panda",
+    "name": "熊猫",
+    "nameEn": "Panda",
+    "url": "/avatars/panda.png"
+  },
+  {
+    "id": "rabbit",
+    "name": "兔子",
+    "nameEn": "Rabbit",
+    "url": "/avatars/rabbit.png"
+  },
+  {
+    "id": "penguin",
+    "name": "企鹅",
+    "nameEn": "Penguin",
+    "url": "/avatars/penguin.png"
+  },
+  {
+    "id": "owl",
+    "name": "猫头鹰",
+    "nameEn": "Owl",
+    "url": "/avatars/owl.png"
+  },
+  {
+    "id": "frog",
+    "name": "青蛙",
+    "nameEn": "Frog",
+    "url": "/avatars/frog.png"
+  },
+  {
+    "id": "bear",
+    "name": "小熊",
+    "nameEn": "Bear",
+    "url": "/avatars/bear.png"
+  },
+  {
+    "id": "tiger",
+    "name": "小虎",
+    "nameEn": "Tiger",
+    "url": "/avatars/tiger.png"
+  },
+  {
+    "id": "koala",
+    "name": "考拉",
+    "nameEn": "Koala",
+    "url": "/avatars/koala.png"
+  },
+  {
+    "id": "robot",
+    "name": "机器人",
+    "nameEn": "Robot",
+    "url": "/avatars/robot.png"
+  }
+]

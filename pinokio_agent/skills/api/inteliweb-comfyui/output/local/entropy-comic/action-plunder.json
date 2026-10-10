@@ -1,0 +1,7 @@
+{
+  "id": "action-plunder",
+  "prompt": "Masked cyberpunk thief snatching a glowing briefcase from an armored courier in a neon market, dynamic theft scene, focus on briefcase exchanging hands, American comic book illustration, graphic novel art, crisp bold black ink contours, intricate crosshatching, sophisticated cel shading, rich teal and amber color palette, cinematic composition, beautifully detailed, professional board game art, no text, no typography, no watermark",
+  "checkpoint": "dreamshaper_8.safetensors",
+  "seed": 2026100906,
+  "promptId": "5048b53d-0c9b-44ad-9cda-52eb842ddc54"
+}

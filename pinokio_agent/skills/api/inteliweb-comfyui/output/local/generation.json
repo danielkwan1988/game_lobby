@@ -1,0 +1,86 @@
+[
+  {
+    "id": "cat",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a cute orange kitten, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid peach background, one single character, square composition, icon design, high quality",
+    "seed": 2026100800,
+    "promptId": "3645cadf-b0f0-4481-89ca-056ee42aa1e6"
+  },
+  {
+    "id": "dog",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a friendly golden puppy, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid sky blue background, one single character, square composition, icon design, high quality",
+    "seed": 2026100801,
+    "promptId": "6fa41409-c8f7-442a-82d1-49d8003a84f0"
+  },
+  {
+    "id": "fox",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a cheerful red fox, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid mint green background, one single character, square composition, icon design, high quality",
+    "seed": 2026100802,
+    "promptId": "d77dd664-1edf-4420-b10e-aa79667c30b5"
+  },
+  {
+    "id": "panda",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a smiling giant panda, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid lavender background, one single character, square composition, icon design, high quality",
+    "seed": 2026100803,
+    "promptId": "a5cea67a-7d0b-49db-83f3-fad3a2023029"
+  },
+  {
+    "id": "rabbit",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a cute white bunny with pink ears, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid pastel pink background, one single character, square composition, icon design, high quality",
+    "seed": 2026100804,
+    "promptId": "1af7e5e1-c6a4-4f08-aa07-d595e96a8a35"
+  },
+  {
+    "id": "penguin",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a friendly baby penguin, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid turquoise background, one single character, square composition, icon design, high quality",
+    "seed": 2026100805,
+    "promptId": "967c034a-71e0-4331-81db-19be93c4b765"
+  },
+  {
+    "id": "owl",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a cute round brown owl, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid pale yellow background, one single character, square composition, icon design, high quality",
+    "seed": 2026100806,
+    "promptId": "097efd54-e7c2-433a-bf36-e8026f0875d8"
+  },
+  {
+    "id": "frog",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a cheerful green frog, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid light blue background, one single character, square composition, icon design, high quality",
+    "seed": 2026100807,
+    "promptId": "fa7bc8a4-9c15-4fca-979b-33f4996dc93c"
+  },
+  {
+    "id": "bear",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a cute brown teddy bear, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid cream background, one single character, square composition, icon design, high quality",
+    "seed": 2026100808,
+    "promptId": "3ef74fee-9009-4599-a32e-09ed5671a21b"
+  },
+  {
+    "id": "tiger",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a cheerful orange tiger cub, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid light green background, one single character, square composition, icon design, high quality",
+    "seed": 2026100809,
+    "promptId": "16206acc-569b-47e6-a230-820132cb316f"
+  },
+  {
+    "id": "koala",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a friendly fluffy gray koala, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid soft rose background, one single character, square composition, icon design, high quality",
+    "seed": 2026100810,
+    "promptId": "aa797e45-d999-426b-ac18-e54de4ebd4b3"
+  },
+  {
+    "id": "robot",
+    "checkpoint": "dreamshaper_8.safetensors",
+    "prompt": "adorable cartoon profile avatar, a cute friendly round turquoise robot, centered head and shoulders portrait, looking at viewer, friendly smile, charming expressive eyes, soft rounded shapes, clean thick outline, polished colorful 2D illustration, simple solid light purple background, one single character, square composition, icon design, high quality",
+    "seed": 2026100811,
+    "promptId": "cc2d026f-42e9-44ae-a0b0-7249c69a5887"
+  }
+]

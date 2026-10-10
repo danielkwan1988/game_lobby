@@ -1,0 +1,63 @@
+# Windows 发布配置模板 —— 复制为 config.yaml 后按需修改
+# Windows release template — copy to config.yaml and edit as needed.
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+  # 花生壳升级 https 后改为 https://你的域名.vicp.fun
+  # 微信内浏览器与微信登录回调都要求 https。
+  public_url: "http://127.0.0.1:8080"
+  read_timeout: 30s
+  write_timeout: 30s
+
+database:
+  # 零依赖模式：sqlite（单文件数据库，双击即跑）
+  driver: sqlite
+  dsn: "./data/lobby.db"
+  # 生产模式：MySQL 8（本机安装或 docker）
+  # driver: mysql
+  # dsn: "lobby:pass@tcp(127.0.0.1:3306)/game_lobby?charset=utf8mb4&parseTime=true&loc=Local"
+  auto_migrate: true
+
+redis:
+  addr: "127.0.0.1:6379"
+  disabled: true
+
+storage:
+  provider: local
+  local_path: "./data/storage"
+  public_base: "/files"
+
+wechat:
+  enabled: false
+  # 升级 https 后填入服务号 AppID/Secret 并将 enabled 改为 true
+  app_id: ""
+  app_secret: ""
+  redirect_uri: ""
+
+room:
+  idle_timeout_hours: 24
+  max_rooms_per_user: 10
+  max_players_per_room: 8
+  cleanup_every_seconds: 60
+
+game:
+  package_max_size_mb: 200
+
+security:
+  # 必填：任意长随机字符串；设置后重启 token 不失效
+  jwt_secret: "please-change-this-to-a-long-random-string"
+  jwt_expire_hours: 24
+  guest_expire_hours: 168
+  password_min_length: 8
+  captcha_expire_minutes: 10
+  captcha_length: 4
+  # 首次启动自动创建超级管理员
+  super_admin_email: "admin@example.com"
+  super_admin_password: "change-this-initial-password"
+
+log:
+  level: info
+  format: text
+  # 服务方式运行建议落盘
+  # file: "C:/lobby/lobby.log"

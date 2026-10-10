@@ -1,0 +1,7 @@
+{
+  "id": "action-heal",
+  "prompt": "Futuristic field medic applying a bandage to an agent arm, glowing medical kit with red cross, hopeful warm light, no blood, American comic book illustration, graphic novel art, crisp bold black ink contours, intricate crosshatching, sophisticated cel shading, rich teal and amber color palette, cinematic composition, beautifully detailed, professional board game art, no text, no typography, no watermark",
+  "checkpoint": "dreamshaper_8.safetensors",
+  "seed": 2026100910,
+  "promptId": "85a24225-c7af-45f1-bace-598870d7e3e1"
+}

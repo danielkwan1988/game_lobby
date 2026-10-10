@@ -1,0 +1,7 @@
+{
+  "id": "action-shoot",
+  "prompt": "Futuristic detective in trench coat aiming a compact sci fi pistol down a neon alley, side view strong silhouette, bright muzzle flash and cinematic motion, no blood, American comic book illustration, graphic novel art, crisp bold black ink contours, intricate crosshatching, sophisticated cel shading, rich teal and amber color palette, cinematic composition, beautifully detailed, professional board game art, no text, no typography, no watermark",
+  "checkpoint": "dreamshaper_8.safetensors",
+  "seed": 2026100905,
+  "promptId": "e6039c4c-118d-4e81-95fe-b5c9f5e75730"
+}

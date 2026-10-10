@@ -1,0 +1,1 @@
+import{s as e}from"./index-B_a0jni4.js";async function t(){return(await e.get(`/api/avatars`)).avatars}export{t};

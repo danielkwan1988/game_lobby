@@ -1,0 +1,8 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Counter Demo</title></head><body>
+<h1>Independent Counter</h1><p id="count">Connecting…</p><button id="increment" disabled>Increment</button>
+<script>
+let state,seat=-1;const send=message=>parent.postMessage({source:'game',message},'*');
+addEventListener('message',event=>{if(event.source!==parent||event.data?.source!=='lobby')return;const m=event.data.message;if(m.type==='state'&&m.meta?.protocol==='lobby-game/1'){state=m.state;seat=m.meta.seat;document.querySelector('#count').textContent=String(state.count);document.querySelector('#increment').disabled=seat!==state.turn||m.meta.phase==='finished'}if(m.type==='error')document.querySelector('#count').textContent=m.error});
+document.querySelector('#increment').onclick=()=>send({type:'action',actionId:crypto.randomUUID(),action:{type:'increment'}});send({type:'hello'});
+</script></body></html>
